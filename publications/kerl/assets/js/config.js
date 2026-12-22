@@ -11,12 +11,18 @@ window.KERL_CONFIG = {
   affiliation: "Inria & DI-ENS, PSL\u00a0Research\u00a0University, Paris, France",
 
   links: [
-    { key: "paper",      label: "Paper",      url: "" },
+    { key: "paper",      label: "arXiv paper", url: "https://arxiv.org/abs/2612.31531" },
     { key: "openreview", label: "OpenReview", url: "", hidden: true },
     { key: "code",       label: "Code",       url: "https://github.com/Simple-Robotics/kerl" }
   ],
 
   show2B: true,
 
-  bibtex: ""
+  bibtex:
+    "@misc{tiofack2026goalsaheadkerlkernel,\n" +
+    "      title={What goals are ahead? Kerl: Kernel Mean Embedding to scale RL},\n" +
+    "      author={Franki Nguimatsia Tiofack and Theotime Le Hellard and Fabian Schramm and Justin Carpentier},\n" +
+    "      year={2026},\n" +
+    "      url={https://arxiv.org/abs/2612.31531},\n" +
+    "}"
 };
