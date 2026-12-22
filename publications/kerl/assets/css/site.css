@@ -51,11 +51,16 @@ p { margin: 0 0 1em; }
 .topbar nav { display: flex; gap: 26px; }
 .topbar nav a { font-size: 14px; color: var(--ink-2); text-decoration: none; }
 .topbar nav a:hover, .topbar nav a[aria-current="true"] { color: var(--ink); }
+/* Link back to the lab's site, beside the wordmark and set apart by a rule. */
+.topbar nav { margin-left: auto; }
+.topbar-home { flex: none; margin-left: 18px; padding-left: 18px; border-left: 1px solid var(--rule); font-size: 14px; font-weight: 600; color: var(--ink-2); text-decoration: none; }
+.topbar-home:hover { color: var(--ink); }
 @media (max-width: 760px) {
   .topbar-in { gap: 18px; }
   .topbar nav { gap: 18px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; min-width: 0; }
   .topbar nav::-webkit-scrollbar { display: none; }
   .topbar nav a { font-size: 13.5px; padding: 12px 0; }
+  .topbar-home { margin-left: 0; padding-left: 18px; font-size: 13.5px; }
 }
 .hero { padding: clamp(40px, 4.6vw, 64px) 0 0; }
 .hero-grid { display: grid; grid-template-columns: 1fr; gap: clamp(32px, 3.4vw, 46px); }
